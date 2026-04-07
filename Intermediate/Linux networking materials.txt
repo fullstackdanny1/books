@@ -1,0 +1,9 @@
+1. DigitalOcean Community (Linux Networking tag) — primary practical resource
+
+2. Linuxize Networking Tutorials — easy, examples first
+
+3. Cobbaut’s Linux Networking — concept grounding
+
+4. TLDP Networking HOWTOs — classic structured reference
+
+5. TCP/IP Guide (free online) — networking fundamentals
